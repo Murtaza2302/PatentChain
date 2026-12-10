@@ -1,0 +1,12 @@
+node_modules/
+.env
+cache/
+artifacts/
+dist/
+coverage/
+.DS_Store
+*.log
+frontend/node_modules/
+frontend/dist/
+backend/node_modules/
+
